@@ -26,11 +26,11 @@
 ## Последние видео
 
 <!-- YOUTUBE:START -->
+- [Адвент-календарь тестировщика 2026: 31 окошко до Нового года #shorts](https://www.youtube.com/shorts/UyHniXaaHdA)
 - [Белый экран: баг фронта или бэка?](https://www.youtube.com/shorts/mIyZX8h9kqY)
 - [Платформа за 10 дней без программистов? #shorts](https://www.youtube.com/shorts/5sJvmBn0r2o)
 - [Что можно вайбкодить, если ты тестировщик #shorts](https://www.youtube.com/shorts/PNVZ3ofqrGE)
 - [Черная пятница на Rusau Learn: курсы по тестированию на 30% дешевле #shorts](https://www.youtube.com/shorts/8_D-0iFQinQ)
-- [Как учиться с ИИ и строить план обучения? #shorts](https://www.youtube.com/shorts/pMttEiN334k)
 <!-- YOUTUBE:END -->
 
 ---
