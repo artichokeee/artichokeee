@@ -26,11 +26,11 @@
 ## Последние видео
 
 <!-- YOUTUBE:START -->
+- [Сколько тестов на поле &quot;Возраст&quot;?](https://www.youtube.com/shorts/maGBFfishzo)
 - [У меня работает. А у пользователя?](https://www.youtube.com/shorts/PhqAj6dZVKc)
 - [Адвент-календарь тестировщика 2026: 31 окошко до Нового года #shorts](https://www.youtube.com/shorts/UyHniXaaHdA)
 - [Белый экран: баг фронта или бэка?](https://www.youtube.com/shorts/mIyZX8h9kqY)
 - [Платформа за 10 дней без программистов? #shorts](https://www.youtube.com/shorts/5sJvmBn0r2o)
-- [Что можно вайбкодить, если ты тестировщик #shorts](https://www.youtube.com/shorts/PNVZ3ofqrGE)
 <!-- YOUTUBE:END -->
 
 ---
